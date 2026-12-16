@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Saawan 👋
 
-<!--
-**Bruce24300014/Bruce24300014** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Artificial Intelligence Undergraduate | Python Developer
 
-Here are some ideas to get you started:
+I'm a B.Tech Artificial Intelligence student interested in building practical applications using Python, AI and databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies I'm Working With
+
+- Python
+- SQL
+- PostgreSQL
+- Oracle
+- FastAPI
+- Git & GitHub
+- Generative AI
+
+### Projects
+
+- **AIVOA-QMS-Agent** – AI-powered Pharmaceutical Quality Management System.
+
+### Currently Learning
+
+- Backend development with Python and FastAPI
+- AI and LLM integrations
+- Database design and management
+
+### Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/jalimedhi-saawan-bb2a45456/
+- Email: saawansai055@gmail.com
